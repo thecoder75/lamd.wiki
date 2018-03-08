@@ -1,1 +1,1 @@
-[Example]() `config.json` file.
+[Example](Example-config.json-File) `config.json` file.
