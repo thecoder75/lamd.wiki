@@ -1,1 +1,1 @@
-Welcome to the lamd wiki!
+[Example]() `config.json` file.
